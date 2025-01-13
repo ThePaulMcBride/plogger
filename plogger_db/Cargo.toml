@@ -1,0 +1,11 @@
+[package]
+name = "plogger_db"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+derive = "1.0.0"
+serde = { version = "1.0.217", features = ["derive"] }
+serde_yaml = "0.9.34"
+time = { version = "0.3.37", features = ["serde", "macros"] }
+uuid = { version = "1.11.1", features = ["v4"] }

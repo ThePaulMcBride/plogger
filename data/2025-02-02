@@ -1,0 +1,19 @@
+---
+date:
+- 2025
+- 33
+aircraft_type: Skyranger Swift
+aircraft_identifier: G-CEZE
+departure_airport: KJFK
+arrival_airport: KJFK
+pic_time:
+- 3600
+- 0
+picus_time: null
+night_time: null
+cross_country_time: null
+simulated_instrument_time: null
+actual_instrument_time: null
+remarks: null
+
+---
